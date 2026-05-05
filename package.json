@@ -1,9 +1,6 @@
 {
-  "devDependencies": {
-    "@ai-hero/sandcastle": "^0.5.7"
-  },
-
+  "type": "module",
   "scripts": {
-    "sandcastle": "npx tsx .sandcastle/main.mts"
+    "test": "node --test"
   }
 }
